@@ -1,8 +1,10 @@
 # Riskmock
 
-![Bygg og deploy](https://github.com/navikt/helse-risk-mock/actions/workflows/main.yml/badge.svg)
+![Bygg og deploy](https://github.com/navikt/sp-risk-mock/actions/workflows/main.yml/badge.svg)
 
 Gir svar på risikovurderinger i dev. Den ekte risikovurderingen virker ikke fullt ut i testmiljøet, så her kan vi selv styre hva svaret skal være.
+
+Imaget heter `sp-risk-mock` som repoet, men Nais-applikasjonen heter av historiske grunner `risk-mock` og ikke `sp-risk-mock`.
 
 ## Integrasjoner
 

@@ -1,7 +1,7 @@
 [versions]
 ktor = "3.6.2"
 tbdLibs = "20261210.0930"
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.0949"
 
 [libraries]
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3", version.ref = "ktor" }
@@ -14,4 +14,4 @@ tbdLibs-jackson = { module = "com.github.navikt.tbd-libs:jackson", version.ref =
 tbdLibs-rapidsAndRiversTest = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbdLibs" }
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }
