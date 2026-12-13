@@ -1,7 +1,7 @@
 [versions]
 ktor = "3.6.2"
-tbdLibs = "20261210.0930"
-sykepengerGradlePlugins = "20261213.0949"
+tbdLibs = "20261213.0952"
+sykepengerGradlePlugins = "20261213.1315"
 
 [libraries]
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3", version.ref = "ktor" }
